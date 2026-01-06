@@ -1,0 +1,8 @@
+.card{
+    background-color: blueviolet;
+    border-radius: 10px;
+    border: 2px;
+    padding : 10px 20px;
+    width:200px;
+    margin-top:30px;
+}
