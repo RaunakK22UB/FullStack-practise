@@ -1,14 +1,14 @@
 import React from 'react'
 import { useState } from 'react'
 import data from './data'
+
 function Accordian() {
   const [show, setShow] = useState(null)
   const [enableMultislection , setEnableMultiSelection] = useState(false)
   const [multi , setMulti] = useState([])
 
-  function handleSingleSelection(selectedId) {
+function handleSingleSelection(selectedId) {
     setShow(selectedId === show ? null : selectedId )
-
   }
 
   function handleMultiSelection(selectrdId){
@@ -33,7 +33,6 @@ function Accordian() {
             <p>{dataItem.question}</p>
             <span className='text-center'>{show == dataItem.id ? "-" : "+"}</span>
             {
-              
                   enableMultislection 
                   ? multi.indexOf(dataItem.id) !== -1 && (
                       <div className='p-3 '><span className='font-bold'>Answer:</span>: {dataItem.answer}</div> 
@@ -43,23 +42,13 @@ function Accordian() {
 
                     <div className='p-3 '><span className='font-bold'>Answer:</span>: {dataItem.answer}</div> 
                   )
-
-                  
-              
-
-
-
-
             /* {
               show === dataItem.id ?
                 <div className='p-3 '><span className='font-bold'>Answer:</span>: {dataItem.answer}</div> : null
-
             } */}
           </div>
-
         ))
       }
-
     </div>
   )
 }

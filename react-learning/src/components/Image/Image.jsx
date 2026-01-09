@@ -4,11 +4,11 @@ import {BsArrowLeftCircleFill , BsArrowRightCircleFill}   from 'react-icons/bs'
 function Image({url ,page=1,limit=10}) {
 
     const [images , setImage] = useState([]);
-    const [currentImage , setCurrentImage] = useState(0)
+    const [currentImage , setCurrentImage] = useState(0);
 
     const [errorMessage , setError] =useState(null);
 
-    const [loading , setLoading] = useState(false)
+    const [loading , setLoading] = useState(false);
     
 
 async function fetchImage(getUrl){
@@ -34,6 +34,8 @@ useEffect(()=>{
       fetchImage(url)
   }
 },[url])
+
+
 if(loading){
     return  <div><p>Please wait we are Fetching the data </p></div>
 }
@@ -53,7 +55,7 @@ function handleForword(){
   return (
     <div className='relative w-[400px] h-[300px] mx-auto flex items-center justify-center overflow-hidden '>
         <BsArrowLeftCircleFill
-          className='cursor-pointer absolute left-2 z-50'
+          className='cursor-pointer absolute left-2 z-1'
           onClick={()=>handlePrevious()}
         />
 
