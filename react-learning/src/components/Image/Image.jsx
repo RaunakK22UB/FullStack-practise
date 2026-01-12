@@ -55,7 +55,7 @@ function handleForword(){
   return (
     <div className='relative w-[400px] h-[300px] mx-auto flex items-center justify-center overflow-hidden '>
         <BsArrowLeftCircleFill
-          className='cursor-pointer absolute left-2 z-1'
+          className='cursor-pointer relative left-2 z-1'
           onClick={()=>handlePrevious()}
         />
 
@@ -79,7 +79,7 @@ function handleForword(){
         }
 
         <BsArrowRightCircleFill
-         className='cursor-pointer absolute right-2 z-50'
+         className='cursor-pointer relative right-2 z-50'
          onClick={()=>handleForword()}
         />
     </div>
